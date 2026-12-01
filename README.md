@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hi, I'm Nora Omar 👋
 
-<!--
-**Nora-dev24/Nora-dev24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Front-End Developer specializing in building clean, responsive, and interactive mobile and web applications with **Flutter**. I enjoy turning ideas into intuitive user interfaces and connecting them smoothly with backend services.
 
-Here are some ideas to get you started:
+**Tech Stack:** Flutter · Dart · HTML/CSS · UI/UX Design · Firebase · REST APIs · Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Featured Projects
+
+* **[University Service Ecosystem](https://github.com/Nora-dev24/University-Service-Ecosystem)** — Unified digital platform for Al-Arab University featuring a Flutter student mobile app and web admin dashboard to digitize academic and financial requests *(Team of 5 — Front-End & UI Implementation)*.
+* **[Hero Mission](https://github.com/Nora-dev24/Hero-Mission)** — Gamified to-do mobile application for children with parental controls, built with Flutter and Firebase *(Team of 5 — Front-End & Interactive UI)*.
+
+---
+
+📫 **Contact:** noraomar.bs@gmail.com
