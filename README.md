@@ -2,7 +2,7 @@
 
 Front-End Developer specializing in building clean, responsive, and interactive mobile application interfaces with **Flutter**. I enjoy turning ideas into intuitive user interfaces and connecting them smoothly with backend services.
 
-**Tech Stack:** Flutter · Dart · HTML/CSS · UI/UX Design · Firebase · REST APIs · Git & GitHub
+**Tech Stack:** Flutter · Dart · HTML/CSS · UI/UX Design · Firebase · REST APIs 
 
 ---
 
