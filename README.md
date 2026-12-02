@@ -8,8 +8,8 @@ Front-End Developer specializing in building clean, responsive, and interactive 
 
 ### Featured Projects
 
-* **[University Service Ecosystem](https://github.com/Nora-dev24/University-Service-Ecosystem)** — Unified digital platform for Al-Arab University featuring a Flutter student mobile app and a web admin dashboard to digitize academic and financial requests *(Team of 5 — Mobile App Front-End & UI)*.
-* **[Hero Mission](https://github.com/Nora-dev24/Hero-Mission)** — Gamified to-do mobile application for children with parental controls, built with Flutter and Firebase *(Team of 5 — Mobile App Front-End & Interactive UI)*.
+* **[University Service Ecosystem](https://github.com/Nora-dev24/University-Service-Ecosystem)** — Unified digital platform for Al-Arab University featuring a Flutter student mobile app and a web admin dashboard to digitize academic and financial requests *(Team of 5 · My Role: Mobile App Front-End & UI)*.
+* **[Hero Mission](https://github.com/Nora-dev24/Hero-Mission)** — Gamified to-do mobile application for children with parental controls, built with Flutter and Firebase *(Team of 5 · My Role: Mobile App Front-End & UI)*.
 
 ---
 
